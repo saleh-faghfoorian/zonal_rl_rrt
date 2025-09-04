@@ -1,0 +1,33 @@
+paths:
+  # Inputs
+  map: data/map.npy
+  start: data/start.npy
+  goal: data/goal.npy
+
+  # Partitioning outputs
+  zones: output/zones.npy
+  medians: output/medians.npy
+  adjacency: output/adjacency.npy
+  DofZ: output/DofZ.npy
+  distance: output/distances.npy
+  startZone: output/start_zone.npy
+  goalZone: output/goal_zone.npy
+
+  # Value iteration outputs
+  policy: output/policy.npy
+  
+
+  # Motion planning outputs
+  subgoals: output/subgoals.npy
+  path: output/final_path.npy
+
+params:
+  depth: 2
+  episodes: 1000
+  alpha: 0.1
+  gamma: 0.9
+  epsilon: 0.9
+  candidate_count: 10
+  min_clearance: 10.0
+  greedy: true
+  max_hops_factor: 4
